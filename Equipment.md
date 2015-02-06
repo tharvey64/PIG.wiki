@@ -1,23 +1,21 @@
-Equipment: 
+# # # Game consists of:
 
- # # Game consists of:
+        # # 2 players, each with
 
-        # 2 players, each with
+            # A name
 
-            - A name
+            # A scoreboard to hold game score
 
-            - A scoreboard to hold game score
+        # # 2 dice, each with
 
-        # 2 dice, each with
+             # A pig face
 
-                    - A pig face
+             # Faces for numbers 2-6
 
-                    - Faces for numbers 2-6
+        # # 2 buttons
 
-        # 2 buttons
+            # one roll
 
-                    - one roll
+            # one bank
 
-                    - one bank
-
-        # 1 scoreboard to hold current player's turn score
+        # # 1 scoreboard to hold current player's turn score

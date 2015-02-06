@@ -1,6 +1,6 @@
-# Equipment: 
+# # # Equipment: 
 
- ## Game consists of:
+ # # Game consists of:
 
         # 2 players, each with
 

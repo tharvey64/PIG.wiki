@@ -13,6 +13,7 @@ Equipment:
                             + One scoreboard to hold current player's turn score
 
 Play:
+
           * Each turn, player has a choice:
 
                             + Roll
